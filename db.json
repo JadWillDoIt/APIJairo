@@ -1,0 +1,34 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "name": "El principito",
+      "author": "Antoine de Saint-Exupéry",
+      "year": 1943
+    },
+    {
+      "id": 2,
+      "name": "Don Quijote de la Mancha",
+      "author": "Miguel de Cervantes",
+      "year": 1605
+    },
+    {
+      "id": 3,
+      "name": "Harry Potter y la piedra filosofal",
+      "author": "J. K. Rowling",
+      "year": 1997
+    },
+    {
+      "id": 4,
+      "name": "Cien años de soledad",
+      "author": "Gabriel García Márquez",
+      "year": 1967
+    },
+    {
+      "id": 5,
+      "name": "Hablan los gurús",
+      "author": "Joseph Boyett",
+      "year": 2024
+    }
+  ]
+}
